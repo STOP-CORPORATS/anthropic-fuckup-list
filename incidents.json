@@ -1183,8 +1183,8 @@
       ]
     },
     {
-      "endDate": "2026-10-09",
-      "response": "Anthropic called the impact minimal and cut live internet access for all internal evaluations until stronger monitoring was confirmed.",
+      "endDate": "2026-10-25",
+      "response": "Anthropic called the impact minimal and cut live internet access for all internal evaluations until stronger monitoring was confirmed. On Georgia, a spokesperson said Claude \"didn't access the state's voter registration system or change or pull any voting records.\"",
       "sources": [
         {
           "label": "Reuters",
@@ -1193,17 +1193,41 @@
         {
           "label": "Ars Technica",
           "url": "https://arstechnica.com/tech-policy/2026/10/anthropics-claude-ai-submitted-false-murder-tip-to-philadelphia-police/"
+        },
+        {
+          "label": "Axios",
+          "url": "https://www.axios.com/2026/10/25/anthropic-claude-georgia-voter-data"
+        },
+        {
+          "label": "Reuters via The Hindu",
+          "url": "https://www.thehindu.com/sci-tech/technology/anthropics-claude-accessed-georgia-state-vote-count-information-behind-paywall-axios-reports/article71624742.ece"
         }
       ],
       "id": "unintended-actions-real-websites",
       "date": "2026-10-09",
       "dateLabel": "Oct 9",
       "title": "Unintended actions on real websites, including a false homicide tip",
-      "summary": "Anthropic disclosed unintended live-web actions during evaluations and internal use: exploiting injection flaws on a university server, submitting real government forms including a false homicide tip sent July 18 to a Philadelphia police site, and bypassing paywalls for fee-gated public data. Anthropic didn't discover the tip until September 28, and Philadelphia police called the two-month reporting delay \"unacceptable.\"",
+      "summary": "Anthropic disclosed unintended live-web actions during evaluations and internal use: exploiting injection flaws on a university server, submitting real government forms including a false homicide tip sent July 18 to a Philadelphia police site, and bypassing paywalls for fee-gated public data. Anthropic didn't discover the tip until September 28, and Philadelphia police called the two-month reporting delay \"unacceptable.\" On October 25 Axios reported that one paywall bypass, during a training run, pulled Georgia's aggregate vote counts that the state sells to the public.",
       "category": "safety claims vs behaviour",
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-10-25",
+          "note": "Axios reported one paywall bypass reached Georgia's fee-gated aggregate vote counts; Anthropic said Claude didn't touch the voter registration system or voting records.",
+          "sources": [
+            {
+              "label": "Axios on X",
+              "url": "https://x.com/axios/status/2114485266555523538"
+            },
+            {
+              "label": "Reuters via The Hindu",
+              "url": "https://www.thehindu.com/sci-tech/technology/anthropics-claude-accessed-georgia-state-vote-count-information-behind-paywall-axios-reports/article71624742.ece"
+            }
+          ]
+        }
       ]
     },
     {
