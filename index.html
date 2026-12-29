@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>THE ANTHROPIC FUCKUP TRACKER</title>
+  <meta name="description" content="A sourced, filterable timeline of Anthropic incidents since 2023, compiled by Ibby Benali from public reporting.">
+  <meta name="author" content="Ibby Benali">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#f4efe6">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://anthropicfuckups.stopcorporats.com/">
+  <meta property="og:url" content="https://anthropicfuckups.stopcorporats.com/">
+  <meta property="og:title" content="THE ANTHROPIC FUCKUP TRACKER">
+  <meta property="og:description" content="A sourced, filterable timeline of Anthropic incidents since 2023, compiled by Ibby Benali from public reporting.">
+  <meta property="og:image" content="https://anthropicfuckups.stopcorporats.com/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="THE ANTHROPIC FUCKUP TRACKER">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="THE ANTHROPIC FUCKUP TRACKER">
+  <meta name="twitter:description" content="A sourced, filterable timeline of Anthropic incidents since 2023, compiled by Ibby Benali from public reporting.">
+  <meta name="twitter:image" content="https://anthropicfuckups.stopcorporats.com/og.jpg">
+  <meta name="twitter:image:alt" content="THE ANTHROPIC FUCKUP TRACKER">
+  <link rel="icon" href="og.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#timeline">Skip to timeline</a>
+
+  <header class="hero">
+    <img
+      class="hero-banner"
+      src="banner.jpg"
+      width="1280"
+      height="512"
+      alt="Satirical cartoon of Dario Amodei dressed as a clown at a podium labeled Safety First, surrounded by cameras, beside the headline THE ANTHROPIC FUCKUP TRACKER"
+    >
+    <h1 class="visually-hidden">THE ANTHROPIC FUCKUP TRACKER</h1>
+  </header>
+
+  <main>
+    <section class="intro panel" aria-labelledby="follow-line">
+      <p id="follow-line" class="follow">Like this tracker? Follow <a href="https://x.com/IbbyBenali" target="_blank" rel="noopener noreferrer">@IbbyBenali</a> on X</p>
+      <p class="kicker">Safety first. Allegedly.</p>
+
+      <div class="counter-row">
+        <div class="days" id="days-count" aria-live="polite">–</div>
+        <div class="counter-copy">
+          <p class="days-label" id="days-label">days since Anthropic's last incident</p>
+          <p class="latest" id="latest-incident"></p>
+        </div>
+      </div>
+
+      <div class="intro-foot">
+        <p class="muted" id="last-updated">Last updated —</p>
+        <a class="btn" id="share-tracker" href="https://x.com/intent/post" target="_blank" rel="noopener noreferrer">Share the tracker on X</a>
+      </div>
+    </section>
+
+    <section class="stats" id="stats" aria-label="Incident counts"></section>
+
+    <section class="panel years" aria-labelledby="years-heading">
+      <h2 id="years-heading">Incidents by year</h2>
+      <div class="year-grid" id="year-counts"></div>
+    </section>
+
+    <section class="panel" aria-labelledby="cats-heading">
+      <h2 id="cats-heading">Incidents by category</h2>
+      <p class="muted caption">All years combined.</p>
+      <div class="bars" id="category-counts"></div>
+    </section>
+
+    <section class="timeline" id="timeline" aria-labelledby="timeline-heading">
+      <h2 id="timeline-heading">Timeline</h2>
+      <p class="muted caption">Newest first. Each entry links to its sources.</p>
+
+      <form class="filters panel" id="filters" role="search">
+        <label class="field grow">
+          <span>Search</span>
+          <input id="q" type="search" name="q" placeholder="Search incidents or sources" autocomplete="off">
+        </label>
+        <label class="field">
+          <span>Year</span>
+          <select id="year" name="year"></select>
+        </label>
+        <label class="field">
+          <span>Month</span>
+          <select id="month" name="month"></select>
+        </label>
+        <label class="field">
+          <span>Category</span>
+          <select id="category" name="category"></select>
+        </label>
+        <label class="field">
+          <span>Evidence</span>
+          <select id="status" name="status"></select>
+        </label>
+        <button class="btn ghost" id="reset" type="button" hidden>Reset</button>
+      </form>
+
+      <p class="muted showing" id="showing">Loading incidents…</p>
+      <div class="cards" id="cards"></div>
+      <p class="empty" id="empty" hidden>No incidents match these filters.</p>
+      <p class="error" id="error" hidden>Could not load incidents.json.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Compiled by Ibby Benali (<a href="https://x.com/IbbyBenali" target="_blank" rel="noopener noreferrer">@IbbyBenali</a>) from public reporting. The 2026 entries come from the article "The Anthropic 2026 Fuck Up List"; earlier entries were researched from news reports, court records and Anthropic's own publications. Every entry links its sources where available and carries an evidence tag. Evidence status reflects who established the facts, not a legal finding. Not affiliated with Anthropic.
+  </footer>
+
+  <noscript>
+    <p class="error">This tracker needs JavaScript to load incidents.json and filter the timeline.</p>
+  </noscript>
+  <script src="app.js" defer></script>
+</body>
+</html>
