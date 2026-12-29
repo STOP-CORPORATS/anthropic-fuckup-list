@@ -315,6 +315,42 @@
       ]
     },
     {
+      "endDate": "2025-09-17",
+      "response": "Anthropic said it \"never reduce[s] model quality due to demand, time of day, or server load\" and acknowledged it \"didn't meet that bar\" on keeping infrastructure changes from affecting outputs.",
+      "sources": [
+        {
+          "label": "Anthropic postmortem",
+          "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
+        },
+        {
+          "label": "InfoQ",
+          "url": "https://www.infoq.com/news/2025/10/anthropic-infrastructure-bugs/"
+        }
+      ],
+      "id": "claude-quality-degradation-postmortem-2025",
+      "date": "2025-08-05",
+      "dateLabel": "Aug 5 – Sep 17, 2025",
+      "title": "Three infrastructure bugs degraded Claude's response quality",
+      "summary": "Between August and early September 2025, three infrastructure bugs intermittently degraded Claude's responses; one routing bug affected 16% of Sonnet 4 requests at its worst hour. Anthropic published a postmortem on September 17.",
+      "category": "product reliability",
+      "status": "confirmed",
+      "tags": [
+        "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2025-09-17",
+          "note": "Anthropic published a postmortem on the three infrastructure bugs.",
+          "sources": [
+            {
+              "label": "Anthropic postmortem",
+              "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "endDate": "2025-10-08",
       "response": "Anthropic said users are \"always in control of this setting\" and can change it at any time.",
       "sources": [
@@ -388,42 +424,6 @@
       "status": "disputed",
       "tags": [
         "Lawsuit / Disputed Claim"
-      ]
-    },
-    {
-      "endDate": "2025-09-17",
-      "response": "Anthropic said it \"never reduce[s] model quality due to demand, time of day, or server load\" and acknowledged it \"didn't meet that bar\" on keeping infrastructure changes from affecting outputs.",
-      "sources": [
-        {
-          "label": "Anthropic postmortem",
-          "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
-        },
-        {
-          "label": "InfoQ",
-          "url": "https://www.infoq.com/news/2025/10/anthropic-infrastructure-bugs/"
-        }
-      ],
-      "id": "claude-quality-degradation-postmortem-2025",
-      "date": "2025-08-05",
-      "dateLabel": "Aug 5 – Sep 17, 2025",
-      "title": "Three infrastructure bugs degraded Claude's response quality",
-      "summary": "Between August and early September 2025, three infrastructure bugs intermittently degraded Claude's responses; one routing bug affected 16% of Sonnet 4 requests at its worst hour. Anthropic published a postmortem on September 17.",
-      "category": "product reliability",
-      "status": "confirmed",
-      "tags": [
-        "Confirmed by Anthropic"
-      ],
-      "updates": [
-        {
-          "date": "2025-09-17",
-          "note": "Anthropic published a postmortem on the three infrastructure bugs.",
-          "sources": [
-            {
-              "label": "Anthropic postmortem",
-              "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
-            }
-          ]
-        }
       ]
     },
     {
@@ -579,38 +579,6 @@
       ]
     },
     {
-      "endDate": "2026-04-23",
-      "response": "Anthropic published an engineering post-mortem on April 23 and reset paid subscriber usage limits as compensation, after seven weeks of silent degradation.",
-      "sources": [
-        {
-          "label": "Anthropic: April 23 post-mortem",
-          "url": "https://www.anthropic.com/research/april-23-postmortem"
-        }
-      ],
-      "id": "claude-code-silent-downgrades",
-      "date": "2026-03-04",
-      "dateLabel": "Mar 4 – Apr 23",
-      "title": "Six weeks of silent Claude Code degradation",
-      "summary": "From March 4, developers noticed Claude Code reading fewer files, forgetting context and draining usage limits faster. Anthropic's April 23 post-mortem confirmed three stacked product-layer bugs: default reasoning effort lowered from high to medium (March 4), a caching change that wiped prior reasoning every turn (March 26), and a verbosity-reduction system prompt that degraded coding (April 16).",
-      "category": "product reliability",
-      "status": "confirmed",
-      "tags": [
-        "Confirmed by Anthropic"
-      ],
-      "updates": [
-        {
-          "date": "2026-04-23",
-          "note": "Anthropic published an engineering post-mortem and reset paid subscriber usage limits.",
-          "sources": [
-            {
-              "label": "Anthropic: April 23 post-mortem",
-              "url": "https://www.anthropic.com/research/april-23-postmortem"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "endDate": "2026-03-31",
       "response": "Anthropic later doubled some Claude Code five-hour limits in May after adding capacity.",
       "sources": [
@@ -645,6 +613,38 @@
             {
               "label": "The Register",
               "url": "https://www.theregister.com/software/2026/03/26/anthropic-tweaks-claude-usage-limits-to-manage-capacity/5225406"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "endDate": "2026-04-23",
+      "response": "Anthropic published an engineering post-mortem on April 23 and reset paid subscriber usage limits as compensation, after seven weeks of silent degradation.",
+      "sources": [
+        {
+          "label": "Anthropic: April 23 post-mortem",
+          "url": "https://www.anthropic.com/research/april-23-postmortem"
+        }
+      ],
+      "id": "claude-code-silent-downgrades",
+      "date": "2026-03-04",
+      "dateLabel": "Mar 4 – Apr 23",
+      "title": "Six weeks of silent Claude Code degradation",
+      "summary": "From March 4, developers noticed Claude Code reading fewer files, forgetting context and draining usage limits faster. Anthropic's April 23 post-mortem confirmed three stacked product-layer bugs: default reasoning effort lowered from high to medium (March 4), a caching change that wiped prior reasoning every turn (March 26), and a verbosity-reduction system prompt that degraded coding (April 16).",
+      "category": "product reliability",
+      "status": "confirmed",
+      "tags": [
+        "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-23",
+          "note": "Anthropic published an engineering post-mortem and reset paid subscriber usage limits.",
+          "sources": [
+            {
+              "label": "Anthropic: April 23 post-mortem",
+              "url": "https://www.anthropic.com/research/april-23-postmortem"
             }
           ]
         }
@@ -1183,6 +1183,42 @@
       ]
     },
     {
+      "endDate": "2026-10-31",
+      "response": "",
+      "sources": [
+        {
+          "label": "SEC (S-1)",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+        },
+        {
+          "label": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-ipo-filing-reveals-month-long-ai-training-pause-and-security-failures-involving-four-ai-models-101793038125131.html"
+        }
+      ],
+      "id": "s1-ipo-disclosures",
+      "date": "2026-10-01",
+      "dateLabel": "October 2026 (S-1 filing)",
+      "title": "S-1 IPO filing: pre-training pause and live-system access in tests",
+      "summary": "Ahead of going public, Anthropic's S-1 revealed a month-plus pause in pre-training a next frontier model over weight-theft and IP security concerns, plus tests during which models accessed live external systems for 10 to 34 hours.",
+      "category": "security",
+      "status": "confirmed",
+      "tags": [
+        "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-10-31",
+          "note": "Anthropic's S-1 disclosed a pre-training pause and tests in which models accessed live external systems.",
+          "sources": [
+            {
+              "label": "SEC (S-1)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "endDate": "2026-10-25",
       "response": "Anthropic called the impact minimal and cut live internet access for all internal evaluations until stronger monitoring was confirmed. On Georgia, a spokesperson said Claude \"didn't access the state's voter registration system or change or pull any voting records.\"",
       "sources": [
@@ -1267,42 +1303,6 @@
       ]
     },
     {
-      "endDate": "2026-10-31",
-      "response": "",
-      "sources": [
-        {
-          "label": "SEC (S-1)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
-        },
-        {
-          "label": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/world-news/us-news/anthropic-ipo-filing-reveals-month-long-ai-training-pause-and-security-failures-involving-four-ai-models-101793038125131.html"
-        }
-      ],
-      "id": "s1-ipo-disclosures",
-      "date": "2026-10-01",
-      "dateLabel": "October 2026 (S-1 filing)",
-      "title": "S-1 IPO filing: pre-training pause and live-system access in tests",
-      "summary": "Ahead of going public, Anthropic's S-1 revealed a month-plus pause in pre-training a next frontier model over weight-theft and IP security concerns, plus tests during which models accessed live external systems for 10 to 34 hours.",
-      "category": "security",
-      "status": "confirmed",
-      "tags": [
-        "Confirmed by Anthropic"
-      ],
-      "updates": [
-        {
-          "date": "2026-10-31",
-          "note": "Anthropic's S-1 disclosed a pre-training pause and tests in which models accessed live external systems.",
-          "sources": [
-            {
-              "label": "SEC (S-1)",
-              "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "endDate": "2026-10-26",
       "response": "Anthropic confirmed limited access to sales, HR and IT systems, said chats, source code and model weights were untouched, shut access down the same day, disabled third-party tools and notified federal authorities. Scope and duration remain disputed.",
       "sources": [
@@ -1352,6 +1352,66 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ]
+    },
+    {
+      "endDate": "2026-10-29",
+      "response": "",
+      "sources": [
+        {
+          "label": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/10/29/claude-users-say-their-accounts-were-banned-after-verification-showed-a-russian-passport"
+        }
+      ],
+      "id": "russian-passport-verification-bans",
+      "date": "2026-10-29",
+      "dateLabel": "Oct 29",
+      "title": "Claude accounts banned after identity verification with Russian passports",
+      "summary": "Users on Reddit, X and Telegram reported that Anthropic banned their Claude accounts immediately after they uploaded Russian passports during Persona identity verification, including paying users living in supported countries such as New Zealand, Georgia and Armenia. Anthropic's usage policy does not mention restrictions based on nationality, and appeals reportedly failed.",
+      "category": "policy & censorship",
+      "status": "independent",
+      "tags": [
+        "User reports"
+      ]
+    },
+    {
+      "endDate": "2026-11-30",
+      "response": "Anthropic denied intentional sabotage of AI research.",
+      "sources": [
+        {
+          "label": "Kahn v. Anthropic order",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.472161/gov.uscourts.cand.472161.50.0.pdf"
+        },
+        {
+          "label": "Claude Service Degradation complaint",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474951/gov.uscourts.cand.474951.1.0.pdf"
+        },
+        {
+          "label": "Buist v. Anthropic docket",
+          "url": "https://cand.uscourts.gov/cases-e-filing/cases/526-cv-10693-nc/buist-et-al-v-anthropic-pbc-et-al"
+        }
+      ],
+      "id": "class-actions-and-degradation-suits",
+      "date": "2026-11-01",
+      "dateLabel": "November 2026",
+      "title": "Class actions and degradation lawsuits pile up",
+      "summary": "User allegations of AI-research degradation mounted alongside class-action suits Kahn v. Anthropic PBC and In Re Claude Service Degradation Litigation, and antitrust suit Buist et al v. Anthropic, PBC, beside the prior $1.5 billion Bartz et al v. Anthropic copyright settlement with 2026 payouts. SemiAnalysis (December 24) also scrutinized plan tokenomics and \"5x\" usage claims.",
+      "category": "legal & copyright",
+      "status": "disputed",
+      "tags": [
+        "Lawsuit / Disputed Claim"
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "note": "Class actions and degradation suits continued through November; Anthropic denied intentional sabotage of AI research.",
+          "sources": [
+            {
+              "label": "Kahn v. Anthropic order",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.472161/gov.uscourts.cand.472161.50.0.pdf"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1420,46 +1480,6 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
-      ]
-    },
-    {
-      "endDate": "2026-11-30",
-      "response": "Anthropic denied intentional sabotage of AI research.",
-      "sources": [
-        {
-          "label": "Kahn v. Anthropic order",
-          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.472161/gov.uscourts.cand.472161.50.0.pdf"
-        },
-        {
-          "label": "Claude Service Degradation complaint",
-          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.474951/gov.uscourts.cand.474951.1.0.pdf"
-        },
-        {
-          "label": "Buist v. Anthropic docket",
-          "url": "https://cand.uscourts.gov/cases-e-filing/cases/526-cv-10693-nc/buist-et-al-v-anthropic-pbc-et-al"
-        }
-      ],
-      "id": "class-actions-and-degradation-suits",
-      "date": "2026-11-01",
-      "dateLabel": "November 2026",
-      "title": "Class actions and degradation lawsuits pile up",
-      "summary": "User allegations of AI-research degradation mounted alongside class-action suits Kahn v. Anthropic PBC and In Re Claude Service Degradation Litigation, and antitrust suit Buist et al v. Anthropic, PBC, beside the prior $1.5 billion Bartz et al v. Anthropic copyright settlement with 2026 payouts. SemiAnalysis (December 24) also scrutinized plan tokenomics and \"5x\" usage claims.",
-      "category": "legal & copyright",
-      "status": "disputed",
-      "tags": [
-        "Lawsuit / Disputed Claim"
-      ],
-      "updates": [
-        {
-          "date": "2026-11-30",
-          "note": "Class actions and degradation suits continued through November; Anthropic denied intentional sabotage of AI research.",
-          "sources": [
-            {
-              "label": "Kahn v. Anthropic order",
-              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.472161/gov.uscourts.cand.472161.50.0.pdf"
-            }
-          ]
-        }
       ]
     },
     {
@@ -1563,30 +1583,6 @@
       ]
     },
     {
-      "endDate": "2026-12-16",
-      "response": "Anthropic disputed assertions of rushed development and security lapses while stating it supports strong government oversight.",
-      "sources": [
-        {
-          "label": "Sharma declaration (Midas Project)",
-          "url": "https://aideclarations.themidasproject.com/people/mrinank-sharma"
-        },
-        {
-          "label": "Reuters (via IEX)",
-          "url": "https://www.iex.nl/Nieuws/889886/FormerOpenAI-Anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show.aspx"
-        }
-      ],
-      "id": "sharma-court-declaration",
-      "date": "2026-12-16",
-      "dateLabel": "December 2026 (declaration dated Nov 12, unsealed with the Dec 16 suits)",
-      "title": "Former safeguards lead's sworn declaration alleges lowered safety standards",
-      "summary": "A sworn declaration by former safeguards lead Mrinank Sharma, compelled by state attorneys general, alleged Anthropic lowered safety standards to accommodate launches, including releasing Claude Opus 4 despite staff concerns and watering down safeguards for catastrophic-misuse models. He cited an internal document in which CEO Dario Amodei described a weapons-related safety standard as \"held together with bobby pins and duct tape.\"",
-      "category": "safety claims vs behaviour",
-      "status": "disputed",
-      "tags": [
-        "Lawsuit / Former-Employee Declaration / Disputed Claim"
-      ]
-    },
-    {
       "endDate": "2026-12-15",
       "response": "",
       "sources": [
@@ -1608,6 +1604,30 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ]
+    },
+    {
+      "endDate": "2026-12-16",
+      "response": "Anthropic disputed assertions of rushed development and security lapses while stating it supports strong government oversight.",
+      "sources": [
+        {
+          "label": "Sharma declaration (Midas Project)",
+          "url": "https://aideclarations.themidasproject.com/people/mrinank-sharma"
+        },
+        {
+          "label": "Reuters (via IEX)",
+          "url": "https://www.iex.nl/Nieuws/889886/FormerOpenAI-Anthropic-researchers-detail-effort-to-lower-safety-standards-court-documents-show.aspx"
+        }
+      ],
+      "id": "sharma-court-declaration",
+      "date": "2026-12-16",
+      "dateLabel": "December 2026 (declaration dated Nov 12, unsealed with the Dec 16 suits)",
+      "title": "Former safeguards lead's sworn declaration alleges lowered safety standards",
+      "summary": "A sworn declaration by former safeguards lead Mrinank Sharma, compelled by state attorneys general, alleged Anthropic lowered safety standards to accommodate launches, including releasing Claude Opus 4 despite staff concerns and watering down safeguards for catastrophic-misuse models. He cited an internal document in which CEO Dario Amodei described a weapons-related safety standard as \"held together with bobby pins and duct tape.\"",
+      "category": "safety claims vs behaviour",
+      "status": "disputed",
+      "tags": [
+        "Lawsuit / Former-Employee Declaration / Disputed Claim"
       ]
     },
     {
@@ -1939,34 +1959,6 @@
       ]
     },
     {
-      "endDate": "2026-12-28",
-      "response": "Anthropic denied user transcripts informed its models.",
-      "sources": [
-        {
-          "label": "Chosun",
-          "url": "https://www.chosun.com/english/industry-en/2026/12/28/PZF443W5L5BSFIB2V5FRSMPFXU/"
-        },
-        {
-          "label": "i10x",
-          "url": "https://i10x.ai/news/anthropic-claude-conjectures-eight-patent-filings-grant-terms-audit"
-        },
-        {
-          "label": "Shailin Thomas on X",
-          "url": "https://x.com/shailinthomas/status/2135826734830276978"
-        }
-      ],
-      "id": "steinegger-conjectures-patent-notices",
-      "date": "2026-12-28",
-      "dateLabel": "Mid–late December (Steinegger interview Dec 28)",
-      "title": "Steinegger moves his lab off Claude; patent notices found in Claude Conjectures",
-      "summary": "Seoul National University biologist Martin Steinegger announced moving his lab off Claude after unsolicited Anthropic emails appeared to overlap with unpublished ideas, and on December 28 said Claude was blocking even basic biology questions and his lab had waited over three months for researcher access. Separately, an audit found 8 of the 270 Claude Conjectures catalog pages carried patent-application notices never mentioned in the launch announcement; no patents have been granted.",
-      "category": "research & science access",
-      "status": "disputed",
-      "tags": [
-        "Disputed Claim / Independent Assessment"
-      ]
-    },
-    {
       "endDate": "2026-12-27",
       "response": "",
       "sources": [
@@ -2032,6 +2024,34 @@
             }
           ]
         }
+      ]
+    },
+    {
+      "endDate": "2026-12-28",
+      "response": "Anthropic denied user transcripts informed its models.",
+      "sources": [
+        {
+          "label": "Chosun",
+          "url": "https://www.chosun.com/english/industry-en/2026/12/28/PZF443W5L5BSFIB2V5FRSMPFXU/"
+        },
+        {
+          "label": "i10x",
+          "url": "https://i10x.ai/news/anthropic-claude-conjectures-eight-patent-filings-grant-terms-audit"
+        },
+        {
+          "label": "Shailin Thomas on X",
+          "url": "https://x.com/shailinthomas/status/2135826734830276978"
+        }
+      ],
+      "id": "steinegger-conjectures-patent-notices",
+      "date": "2026-12-28",
+      "dateLabel": "Mid–late December (Steinegger interview Dec 28)",
+      "title": "Steinegger moves his lab off Claude; patent notices found in Claude Conjectures",
+      "summary": "Seoul National University biologist Martin Steinegger announced moving his lab off Claude after unsolicited Anthropic emails appeared to overlap with unpublished ideas, and on December 28 said Claude was blocking even basic biology questions and his lab had waited over three months for researcher access. Separately, an audit found 8 of the 270 Claude Conjectures catalog pages carried patent-application notices never mentioned in the launch announcement; no patents have been granted.",
+      "category": "research & science access",
+      "status": "disputed",
+      "tags": [
+        "Disputed Claim / Independent Assessment"
       ]
     }
   ]
