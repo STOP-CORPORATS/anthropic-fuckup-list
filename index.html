@@ -48,7 +48,7 @@
       <div class="counter-row">
         <div class="days" id="days-count" aria-live="polite">–</div>
         <div class="counter-copy">
-          <p class="days-label" id="days-label">days since Anthropic's last incident</p>
+          <p class="days-label" id="days-label">days since Anthropic's last NEW incident</p>
           <p class="latest" id="latest-incident"></p>
         </div>
       </div>
@@ -57,6 +57,13 @@
         <p class="muted" id="last-updated">Last updated —</p>
         <a class="btn" id="share-tracker" href="https://x.com/intent/post" target="_blank" rel="noopener noreferrer">Share the tracker on X</a>
       </div>
+    </section>
+
+    <section class="panel updates" id="latest-updates" aria-labelledby="updates-heading">
+      <h2 id="updates-heading">Latest updates</h2>
+      <p class="muted caption">Newest dated events first. Titles jump to the incident.</p>
+      <ol class="update-list" id="update-list"></ol>
+      <button class="btn ghost" id="updates-more" type="button" hidden>Show more</button>
     </section>
 
     <section class="stats" id="stats" aria-label="Incident counts"></section>

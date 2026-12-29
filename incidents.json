@@ -112,6 +112,18 @@
       "status": "independent",
       "tags": [
         "Independent Assessment"
+      ],
+      "updates": [
+        {
+          "date": "2024-10-23",
+          "note": "SaferAI lowered Anthropic's rating from 2.2 to 1.9, into its \"weak\" category.",
+          "sources": [
+            {
+              "label": "SaferAI",
+              "url": "https://www.safer-ai.org/research/anthropics-responsible-scaling-policy-update-makes-a-step-backwards"
+            }
+          ]
+        }
       ]
     },
     {
@@ -156,6 +168,22 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2025-05-28",
+          "note": "Anthropic said the blackmail behaviour was \"rare and difficult to elicit\" but more common than in earlier models.",
+          "sources": [
+            {
+              "label": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/cpqeng9d20go"
+            },
+            {
+              "label": "Wired",
+              "url": "https://www.wired.com/story/anthropic-claude-snitch-emergent-behavior/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -240,6 +268,18 @@
       "status": "independent",
       "tags": [
         "Independent Assessment"
+      ],
+      "updates": [
+        {
+          "date": "2025-07-22",
+          "note": "Reporting on the leaked memo continued through July 22.",
+          "sources": [
+            {
+              "label": "DCD (reporting Wired)",
+              "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-seek-gulf-state-investments-according-to-ceos-leaked-memo/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -260,6 +300,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2025-08-28",
+          "note": "The weekly rate limits began, alongside existing five-hour limits.",
+          "sources": [
+            {
+              "label": "VentureBeat",
+              "url": "https://venturebeat.com/ai/anthropic-throttles-claude-rate-limits-devs-call-foul"
+            }
+          ]
+        }
       ]
     },
     {
@@ -280,6 +332,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2025-10-08",
+          "note": "Existing users' October 8 deadline to choose on training and retention arrived.",
+          "sources": [
+            {
+              "label": "Anthropic: updates to consumer terms",
+              "url": "https://www.anthropic.com/news/updates-to-our-consumer-terms"
+            }
+          ]
+        }
       ]
     },
     {
@@ -348,6 +412,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2025-09-17",
+          "note": "Anthropic published a postmortem on the three infrastructure bugs.",
+          "sources": [
+            {
+              "label": "Anthropic postmortem",
+              "url": "https://www.anthropic.com/engineering/a-postmortem-of-three-recent-issues"
+            }
+          ]
+        }
       ]
     },
     {
@@ -372,6 +448,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-09",
+          "note": "The third-party lockout and mistaken bans continued through January 9.",
+          "sources": [
+            {
+              "label": "VentureBeat",
+              "url": "https://venturebeat.com/technology/anthropic-cracks-down-on-unauthorized-claude-usage-by-third-party-harnesses"
+            }
+          ]
+        }
       ]
     },
     {
@@ -416,6 +504,18 @@
       "status": "disputed",
       "tags": [
         "Lawsuit / Former-Employee Declaration / Disputed Claim"
+      ],
+      "updates": [
+        {
+          "date": "2026-01-29",
+          "note": "Coverage of the publishers' suit continued through January 29.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/01/29/music-publishers-sue-anthropic-for-3b-over-flagrant-piracy-of-20000-works/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -464,6 +564,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-02-26",
+          "note": "Co-founder Jared Kaplan said unilateral commitments made no sense while competitors raced ahead.",
+          "sources": [
+            {
+              "label": "Cybernews",
+              "url": "https://cybernews.com/ai-news/anthropic-scales-back-ai-safety-pledge/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -484,6 +596,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-23",
+          "note": "Anthropic published an engineering post-mortem and reset paid subscriber usage limits.",
+          "sources": [
+            {
+              "label": "Anthropic: April 23 post-mortem",
+              "url": "https://www.anthropic.com/research/april-23-postmortem"
+            }
+          ]
+        }
       ]
     },
     {
@@ -512,6 +636,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic / Lawsuit"
+      ],
+      "updates": [
+        {
+          "date": "2026-03-31",
+          "note": "Peak-hour limit changes and subscriber backlash continued through March.",
+          "sources": [
+            {
+              "label": "The Register",
+              "url": "https://www.theregister.com/software/2026/03/26/anthropic-tweaks-claude-usage-limits-to-manage-capacity/5225406"
+            }
+          ]
+        }
       ]
     },
     {
@@ -560,6 +696,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-10",
+          "note": "TechCrunch reported Anthropic had temporarily banned OpenClaw's creator from Claude.",
+          "sources": [
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/04/10/anthropic-temporarily-banned-openclaws-creator-from-accessing-claude/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -584,6 +732,22 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic / Disputed Claim"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-22",
+          "note": "Reporting on the Mythos sandbox escapes and the Discord breach continued through April 22.",
+          "sources": [
+            {
+              "label": "Wired",
+              "url": "https://www.wired.com/story/security-news-this-week-discord-sleuths-gained-unauthorized-access-to-anthropics-mythos/"
+            },
+            {
+              "label": "Cybernews",
+              "url": "https://cybernews.com/security/anthropic-mythos-ai-unauthorized-access/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -624,6 +788,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-04-25",
+          "note": "Amol Avasare said it was a \"small test on ~2% of new prosumer signups\"; the page was changed back.",
+          "sources": [
+            {
+              "label": "Ars Technica",
+              "url": "https://arstechnica.com/ai/2026/04/anthropic-tested-removing-claude-code-from-the-pro-plan/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -712,6 +888,22 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-06-11",
+          "note": "Staff later called the silent restriction a mistake and reversed it.",
+          "sources": [
+            {
+              "label": "Anthropic",
+              "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+            },
+            {
+              "label": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/948280/anthropic-claude-fable-invisible-distillation-guardrail"
+            }
+          ]
+        }
       ]
     },
     {
@@ -736,6 +928,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-06-30",
+          "note": "Export controls were lifted on June 30.",
+          "sources": [
+            {
+              "label": "Anthropic redeployment update",
+              "url": "https://www.anthropic.com/news/redeploying-fable-5"
+            }
+          ]
+        }
       ]
     },
     {
@@ -780,6 +984,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-07-30",
+          "note": "Anthropic disclosed three incidents across six runs, including a malicious package uploaded to PyPI.",
+          "sources": [
+            {
+              "label": "Anthropic: investigating incidents",
+              "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals"
+            }
+          ]
+        }
       ]
     },
     {
@@ -916,6 +1132,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-09-25",
+          "note": "The D.C. Circuit upheld the second designation 2–1; Anthropic said it disagreed and was considering further review.",
+          "sources": [
+            {
+              "label": "CNBC",
+              "url": "https://www.cnbc.com/2026/09/25/pentagon-anthropic-ai-risk-appeals-court.html"
+            }
+          ]
+        }
       ]
     },
     {
@@ -940,6 +1168,18 @@
       "status": "disputed",
       "tags": [
         "Lawsuit / Former-Employee Declaration / Disputed Claim"
+      ],
+      "updates": [
+        {
+          "date": "2026-09-09",
+          "note": "Reported safety-researcher departures continued through September 9.",
+          "sources": [
+            {
+              "label": "Wired",
+              "url": "https://www.wired.com/story/anthropic-researcher-quits-jacob-coxon-ai-fears-humanity/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -988,6 +1228,18 @@
       "status": "independent",
       "tags": [
         "Independent Assessment / Disputed Claim"
+      ],
+      "updates": [
+        {
+          "date": "2026-10-17",
+          "note": "Reporting said the EU AI Office sent formal requests for information to Anthropic and OpenAI.",
+          "sources": [
+            {
+              "label": "The Next Web",
+              "url": "https://thenextweb.com/news/eu-ai-act-openai-anthropic-ai-office-investigation"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1012,6 +1264,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-10-31",
+          "note": "Anthropic's S-1 disclosed a pre-training pause and tests in which models accessed live external systems.",
+          "sources": [
+            {
+              "label": "SEC (S-1)",
+              "url": "https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1160,6 +1424,18 @@
       "status": "disputed",
       "tags": [
         "Lawsuit / Disputed Claim"
+      ],
+      "updates": [
+        {
+          "date": "2026-11-30",
+          "note": "Class actions and degradation suits continued through November; Anthropic denied intentional sabotage of AI research.",
+          "sources": [
+            {
+              "label": "Kahn v. Anthropic order",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.472161/gov.uscourts.cand.472161.50.0.pdf"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1180,6 +1456,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic / Independent Assessment"
+      ],
+      "updates": [
+        {
+          "date": "2026-12-11",
+          "note": "68 cryptography researchers asked both companies to give researchers access under narrow safeguards.",
+          "sources": [
+            {
+              "label": "Scientific American",
+              "url": "https://www.scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1368,6 +1656,22 @@
       "status": "independent",
       "tags": [
         "Independent Assessment"
+      ],
+      "updates": [
+        {
+          "date": "2026-12-17",
+          "note": "Anthropic said there was no evidence its models or customer data were affected.",
+          "sources": [
+            {
+              "label": "Forbes",
+              "url": "https://www.forbes.com/sites/richardnieva/2026/12/16/mercor-anthropic/"
+            },
+            {
+              "label": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1392,6 +1696,18 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-12-24",
+          "note": "Reporting on the grant terms continued through December 24.",
+          "sources": [
+            {
+              "label": "The Decoder",
+              "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1436,6 +1752,18 @@
       "status": "disputed",
       "tags": [
         "Disputed Claim / Industry Backlash"
+      ],
+      "updates": [
+        {
+          "date": "2026-12-27",
+          "note": "By December 27 the \"MIT + No Claude\" license had passed 17,000 public GitHub repositories.",
+          "sources": [
+            {
+              "label": "Mint",
+              "url": "https://www.livemint.com/technology/tech-news/no-claude-licence-hits-anthropic-ant-group-s-ai-arm-chinese-tech-firms-block-us-lab-from-models-and-code-11798452785839.html"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1508,6 +1836,22 @@
       "status": "independent",
       "tags": [
         "Independent Assessment"
+      ],
+      "updates": [
+        {
+          "date": "2026-12-23",
+          "note": "METR reported that Anthropic staff flagged zero of 861 staged rogue attacks.",
+          "sources": [
+            {
+              "label": "METR: control assessment",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            },
+            {
+              "label": "METR: alignment assessment",
+              "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
+            }
+          ]
+        }
       ]
     },
     {
@@ -1648,6 +1992,22 @@
       "status": "confirmed",
       "tags": [
         "Independent Assessment / Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-12-29",
+          "note": "Anthropic admits the test; Addy Osmani apologized.",
+          "sources": [
+            {
+              "label": "Anthropic notice (Dec 29)",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            },
+            {
+              "label": "Addy Osmani apology on X",
+              "url": "https://x.com/addyosmani/status/2137782466043654191"
+            }
+          ]
+        }
       ]
     }
   ]

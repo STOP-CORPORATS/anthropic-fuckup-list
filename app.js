@@ -28,6 +28,7 @@
     month: "all",
     category: "all",
     status: "all",
+    updatesShown: 8,
   };
 
   function $(id) {
@@ -38,6 +39,18 @@
     var parts = String(iso || "").split("-").map(Number);
     if (!parts[0] || !parts[1] || !parts[2]) return iso || "";
     return MONTHS[parts[1] - 1] + " " + parts[2] + ", " + parts[0];
+  }
+
+  function shortDate(iso) {
+    var parts = String(iso || "").split("-").map(Number);
+    if (!parts[0] || !parts[1] || !parts[2]) return iso || "";
+    return MONTHS[parts[1] - 1] + " " + parts[2];
+  }
+
+  function shortTitle(incident) {
+    var title = String(incident.title || "");
+    var cut = title.indexOf(":");
+    return cut > 0 ? title.slice(0, cut) : title;
   }
 
   function dayNumber(iso) {
@@ -133,6 +146,75 @@
     return best;
   }
 
+  function newestStartIncident(incidents) {
+    var best = null;
+    incidents.forEach(function (incident) {
+      if (!best || incident.date > best.date || (incident.date === best.date && incident.id > best.id)) {
+        best = incident;
+      }
+    });
+    return best;
+  }
+
+  function incidentUpdates(incident) {
+    if (Array.isArray(incident.updates) && incident.updates.length) {
+      return incident.updates.filter(function (update) {
+        return update && update.date;
+      });
+    }
+    if (incident.endDate && incident.endDate > incident.date) {
+      return [{
+        date: incident.endDate,
+        note: incident.response || incident.summary || "Update",
+      }];
+    }
+    return [];
+  }
+
+  function datedEvents(incidents) {
+    var events = [];
+    incidents.forEach(function (incident) {
+      events.push({
+        date: incident.date,
+        kind: "new",
+        label: "New incident",
+        note: incident.summary || "",
+        incident: incident,
+      });
+      incidentUpdates(incident).forEach(function (update) {
+        events.push({
+          date: update.date,
+          kind: "update",
+          label: "Update",
+          note: update.note || "",
+          incident: incident,
+        });
+      });
+    });
+    events.sort(function (a, b) {
+      if (a.date !== b.date) return a.date < b.date ? 1 : -1;
+      if (a.kind !== b.kind) return a.kind === "update" ? -1 : 1;
+      if (a.incident.id < b.incident.id) return -1;
+      if (a.incident.id > b.incident.id) return 1;
+      return 0;
+    });
+    return events;
+  }
+
+  function revealIncident(id) {
+    var card = document.getElementById(id);
+    if (!card) {
+      state.query = "";
+      state.year = "all";
+      state.month = "all";
+      state.category = "all";
+      state.status = "all";
+      render();
+      card = document.getElementById(id);
+    }
+    if (card) card.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
   function incidentNumbers(incidents) {
     var ordered = incidents.slice().sort(function (a, b) {
       if (a.date < b.date) return -1;
@@ -195,23 +277,58 @@
 
   function renderHeader() {
     var incidents = state.incidents;
-    var newest = newestIncident(incidents);
-    var days = newest ? Math.max(0, dayNumber(todayIso()) - dayNumber(latestDate(newest))) : null;
+    var newest = newestStartIncident(incidents);
+    var days = newest ? Math.max(0, dayNumber(todayIso()) - dayNumber(newest.date)) : null;
     $("days-count").textContent = days === null ? "–" : String(days);
-    $("days-label").textContent = (days === 1 ? "day" : "days") + " since Anthropic's last incident";
+    $("days-label").textContent = (days === 1 ? "day" : "days") + " since Anthropic's last NEW incident";
     $("last-updated").textContent = state.lastUpdated ? "Last updated " + prettyDate(state.lastUpdated) : "Last updated —";
 
     var latest = $("latest-incident");
     latest.textContent = "";
-    if (newest) {
-      latest.appendChild(document.createTextNode("Latest: "));
-      latest.appendChild(el("a", { href: "#" + newest.id, text: newest.title }));
-      latest.appendChild(document.createTextNode(" (" + newest.dateLabel + ")"));
+    var events = datedEvents(incidents);
+    var recent = events[0];
+    if (recent) {
+      var link = el("a", { href: "#" + recent.incident.id, text: shortTitle(recent.incident) });
+      link.addEventListener("click", function (event) {
+        event.preventDefault();
+        revealIncident(recent.incident.id);
+      });
+      latest.appendChild(document.createTextNode("Last updated: " + shortDate(recent.date) + ", "));
+      latest.appendChild(link);
+      latest.appendChild(document.createTextNode(": " + (recent.note || recent.label)));
     }
 
     var shareText = "It's been " + (days == null ? 0 : days) + (days === 1 ? " day" : " days") +
-      " since Anthropic's last incident. " + incidents.length + " incidents tracked so far, every one sourced.";
+      " since Anthropic's last NEW incident. " + incidents.length + " incidents tracked so far, every one sourced.";
     $("share-tracker").href = xIntent(shareText, siteUrl());
+  }
+
+  function renderUpdates() {
+    var events = datedEvents(state.incidents);
+    var root = $("update-list");
+    var more = $("updates-more");
+    root.textContent = "";
+    events.slice(0, state.updatesShown).forEach(function (event) {
+      var title = el("a", {
+        class: "update-title",
+        href: "#" + event.incident.id,
+        text: event.incident.title,
+      });
+      title.addEventListener("click", function (click) {
+        click.preventDefault();
+        revealIncident(event.incident.id);
+      });
+      root.appendChild(el("li", { class: "update-item" }, [
+        el("div", { class: "update-date", text: shortDate(event.date) }),
+        el("div", { class: "update-body" }, [
+          el("div", { class: "update-kind", text: event.label }),
+          title,
+          el("p", { class: "update-note", text: event.note }),
+        ]),
+      ]));
+    });
+    more.hidden = events.length <= 8;
+    more.textContent = state.updatesShown > 8 ? "Show less" : "Show more";
   }
 
   function renderStats() {
@@ -356,6 +473,7 @@
 
   function render() {
     renderHeader();
+    renderUpdates();
     renderStats();
     renderFilters();
     renderCards();
@@ -384,6 +502,10 @@
     });
     $("filters").addEventListener("submit", function (event) {
       event.preventDefault();
+    });
+    $("updates-more").addEventListener("click", function () {
+      state.updatesShown = state.updatesShown > 8 ? 8 : datedEvents(state.incidents).length;
+      renderUpdates();
     });
   }
 

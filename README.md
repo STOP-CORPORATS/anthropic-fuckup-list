@@ -13,4 +13,6 @@ The page loads `incidents.json` at runtime.
 
 Each incident needs `id`, `date`, `endDate`, `dateLabel`, `title`, `summary`, `category`, `status`, `tags`, `response`, and `sources` (`label` and `url`).
 
+An incident may also include an optional `updates` array of later developments: `{ "date": "YYYY-MM-DD", "note": "...", "sources": [{ "label": "...", "url": "..." }] }`. The page still loads incidents that omit `updates`. New incidents are dated from `date`. If `endDate` is later than `date` and `updates` is missing, the page treats `endDate` as one later update.
+
 Live site: https://anthropicfuckups.stopcorporats.com/
