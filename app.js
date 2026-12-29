@@ -22,7 +22,6 @@
 
   var state = {
     incidents: [],
-    lastUpdated: "",
     query: "",
     year: "all",
     month: "all",
@@ -281,7 +280,6 @@
     var days = newest ? Math.max(0, dayNumber(todayIso()) - dayNumber(newest.date)) : null;
     $("days-count").textContent = days === null ? "–" : String(days);
     $("days-label").textContent = (days === 1 ? "day" : "days") + " since Anthropic's last NEW incident";
-    $("last-updated").textContent = state.lastUpdated ? "Last updated " + prettyDate(state.lastUpdated) : "Last updated —";
 
     var latest = $("latest-incident");
     latest.textContent = "";
@@ -520,7 +518,6 @@
       state.incidents = Array.isArray(data.incidents) ? data.incidents.filter(function (incident) {
         return incident && incident.id;
       }) : [];
-      state.lastUpdated = data.lastUpdated || "";
       $("error").hidden = true;
       render();
     })
