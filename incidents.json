@@ -335,8 +335,8 @@
       "date": "2026-12-18",
       "endDate": "2026-12-18",
       "dateLabel": "Dec 18",
-      "title": "Wise Music sues Anthropic over lyrics of 2,764 songs",
-      "summary": "Six Wise Music Group companies, led by Music Sales Corporation, sued Anthropic in the Northern District of California, alleging lyrics from 2,764 of their compositions were in data used to train Claude. Counting statutory and DMCA damages, the complaint's maximum demand is about $492 million; the allegations have not been tested in court.",
+      "title": "Wise Music sues Anthropic over lyrics of 2,764 songs in $1B+ two-lawsuit push",
+      "summary": "Six Wise Music Group companies, led by Music Sales Corporation, sued Anthropic in the Northern District of California, alleging lyrics from 2,764 of their compositions were in data used to train Claude. The complaint seeks about $492 million in statutory and DMCA damages. In a second lawsuit, Wise Music seeks about $548 million from Suno, which it alleges sent lyric-generation prompts through Anthropic's Claude via Amazon Bedrock; together the two suits seek about $1.04 billion. The allegations have not been tested in court.",
       "category": "legal & copyright",
       "status": "disputed",
       "tags": [
@@ -351,6 +351,10 @@
         {
           "label": "The AI Musicpreneur",
           "url": "https://www.aimusicpreneur.com/ai-music-news/wise-music-suno-anthropic-copyright-lawsuits-december-2026/"
+        },
+        {
+          "label": "Digital Music News",
+          "url": "https://www.digitalmusicnews.com/2026/12/20/wise-music-group-suno-anthropic-lawsuit/"
         }
       ]
     },
