@@ -7,54 +7,6 @@
   },
   "incidents": [
     {
-      "id": "spacex-grok-claude-distillation",
-      "date": "2026-12-30",
-      "endDate": "2026-12-30",
-      "dateLabel": "Dec 30",
-      "title": "NYT: SpaceX secretly trained Grok on Claude for a year, while Anthropic pays Musk ~$3B a month for compute",
-      "summary": "The New York Times reported that SpaceX engineers covertly used Anthropic's models to train Grok for more than a year, finding workarounds each time access was cut, including a plan to collect 1 million Claude coding examples. According to the Times, it was SpaceX itself that shut off employee access to Claude after Anthropic complained, and Tesla staff lost access too. Access was restored within days, Anthropic gained audit rights, and Tesla signed a long-term deal with Anthropic. The Times reports Anthropic expects to pay SpaceX $3 billion a month for data center compute. Critics on X questioned the Times' credibility, noting it had not covered Anthropic's Umber Finch device scanning, that it has AI licensing deals with Anthropic's biggest backers Amazon and Google, and that it is suing SpaceX's AI unit over Grok.",
-      "category": "other",
-      "status": "disputed",
-      "tags": [
-        "Independent Assessment / Disputed Claim"
-      ],
-      "response": "Elon Musk called the report \"half-truths and outright lies\" and said \"they did not cut us off, I cut them off\" over \"tainted data\", although the Times itself reported that SpaceX shut off access. He called the Anthropic examples used for Grok \"microscopic\" but did not deny using them, and said the relationship with Anthropic is \"very positive\". Anthropic had not commented publicly.",
-      "sources": [
-        {
-          "label": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
-        },
-        {
-          "label": "NYT via Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/30/business/musk-spacex-anthropic-ai/"
-        },
-        {
-          "label": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt"
-        },
-        {
-          "label": "Musk's response (via Sawyer Merritt)",
-          "url": "https://x.com/SawyerMerritt/status/2138349301700927810"
-        },
-        {
-          "label": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/musk-reveals-long-term-tesla-deal-with-anthropic-after-report-spacex-secretly-used-its-ai-to-train-grok-185059921.html"
-        },
-        {
-          "label": "Tae Kim on X",
-          "url": "https://x.com/firstadopter/status/2138111771856826503"
-        },
-        {
-          "label": "Reuters: NYT–Google deal and SpaceXSI lawsuit",
-          "url": "https://reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/"
-        },
-        {
-          "label": "TheWrap: NYT AI licensing deals",
-          "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-google-ai-content-licensing-deal/"
-        }
-      ]
-    },
-    {
       "id": "taelin-100k-refund-refused",
       "date": "2026-12-30",
       "endDate": "2026-12-30",
