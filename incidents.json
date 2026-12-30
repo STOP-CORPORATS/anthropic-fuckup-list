@@ -79,7 +79,7 @@
       ]
     },
     {
-      "endDate": "2026-12-29",
+      "endDate": "2026-12-30",
       "response": "Anthropic admitted the code \"was broader than the test required,\" said the mobile test code is now turned off, and said it is deleting the data collected except where legally required to keep it. On December 29, Addy Osmani apologized on X: \"That wasn't okay at all, whatever our reasons were,\" adding Anthropic would \"still need to test ways to prevent fraud.\"",
       "sources": [
         {
@@ -97,11 +97,19 @@
         {
           "label": "Addy Osmani apology on X",
           "url": "https://x.com/addyosmani/status/2137782466043654191"
+        },
+        {
+          "label": "sysnote: 20.10192.1 drops Glistening Summit",
+          "url": "https://sysnote.net/news/claude-desktop-20-10192-1-drops-glistening-summit-a-browser-device-signal-check"
+        },
+        {
+          "label": "MACCUS: Sift tracker remains",
+          "url": "https://maccus.fr/en/claude-desktop-sift-glistening-summit/"
         }
       ],
       "id": "umber-finch-device-check",
       "date": "2026-12-27",
-      "dateLabel": "Dec 27–29 (test ran Dec 15–27)",
+      "dateLabel": "Dec 27–30 (test ran Dec 15–27)",
       "title": "Umber Finch: undisclosed device-inspection module in Claude Desktop",
       "summary": "Researchers exposed an undocumented, encrypted device-inspection module, Umber Finch, inside Claude Desktop; in offline Windows testing it ran 153 native system queries and compiled a 136-field report including hardware IDs, open ports and keyboard and mouse activity counts. Anthropic's December 29 notice said the test ran December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts, and that its iOS and Android apps contained code for a similar test.",
       "category": "privacy & surveillance",
@@ -121,6 +129,20 @@
             {
               "label": "Addy Osmani apology on X",
               "url": "https://x.com/addyosmani/status/2137782466043654191"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Independent reviews found Claude Desktop 20.3155.2, the build Anthropic said removes Umber Finch, still carried a second Anthropic device check, \"Glistening Summit\", and the key and address of fraud vendor Sift's fingerprinting script; build 20.10192.1 drops Glistening Summit, and Anthropic has not commented.",
+          "sources": [
+            {
+              "label": "sysnote: 20.10192.1 drops Glistening Summit",
+              "url": "https://sysnote.net/news/claude-desktop-20-10192-1-drops-glistening-summit-a-browser-device-signal-check"
+            },
+            {
+              "label": "MACCUS: Sift tracker remains",
+              "url": "https://maccus.fr/en/claude-desktop-sift-glistening-summit/"
             }
           ]
         }
