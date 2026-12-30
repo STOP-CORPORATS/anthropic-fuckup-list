@@ -329,6 +329,45 @@
     more.textContent = state.updatesShown > 8 ? "Show less" : "Show more";
   }
 
+  function renderYearChart(incidents) {
+    var datedYears = incidents.map(yearOf).filter(Boolean).map(Number);
+    var currentYear = new Date().getFullYear();
+    var earliest = datedYears.length ? Math.min.apply(null, datedYears) : currentYear;
+    var latest = Math.max(currentYear, datedYears.length ? Math.max.apply(null, datedYears) : currentYear);
+    var rows = [];
+    for (var year = earliest; year <= latest; year += 1) {
+      var key = String(year);
+      rows.push({
+        year: key,
+        n: incidents.filter(function (incident) { return yearOf(incident) === key; }).length,
+      });
+    }
+    var max = rows.reduce(function (m, row) { return Math.max(m, row.n); }, 1);
+    var summary = rows.map(function (row) {
+      return row.year + ": " + row.n;
+    }).join(", ");
+    var root = $("year-counts");
+    root.textContent = "";
+    root.setAttribute("aria-label", "Incidents by year. " + summary + ".");
+    $("year-counts-text").textContent = "Incidents by year. " + summary + ".";
+    rows.forEach(function (row) {
+      var pct = (row.n / max) * 100;
+      var bar = el("div", { class: "year-bar" });
+      bar.style.height = "calc((100% - 36px) * " + (row.n / max) + ")";
+      var children = [
+        el("div", { class: "year-bar-wrap" }, [
+          el("b", { class: "year-n", text: String(row.n) }),
+          bar,
+        ]),
+        el("span", { class: "year-label", text: row.year }),
+      ];
+      if (row.year === String(currentYear)) {
+        children.push(el("span", { class: "year-note", text: "so far" }));
+      }
+      root.appendChild(el("div", { class: "year-col" }, children));
+    });
+  }
+
   function renderStats() {
     var incidents = state.incidents;
     var years = Array.from(new Set(incidents.map(yearOf))).filter(Boolean).sort();
@@ -348,26 +387,7 @@
       ]));
     });
 
-    var yearRoot = $("year-counts");
-    yearRoot.textContent = "";
-    years.forEach(function (year) {
-      var n = incidents.filter(function (i) { return yearOf(i) === year; }).length;
-      var btn = el("button", {
-        class: "year-btn",
-        type: "button",
-        "aria-pressed": state.year === year ? "true" : "false",
-      }, [
-        el("b", { text: String(n) }),
-        el("span", { text: year }),
-      ]);
-      btn.addEventListener("click", function () {
-        state.year = state.year === year ? "all" : year;
-        $("year").value = state.year;
-        render();
-        $("timeline").scrollIntoView({ behavior: "smooth", block: "start" });
-      });
-      yearRoot.appendChild(btn);
-    });
+    renderYearChart(incidents);
 
     var counts = CATEGORIES.map(function (category) {
       return { c: category, n: incidents.filter(function (i) { return i.category === category; }).length };
