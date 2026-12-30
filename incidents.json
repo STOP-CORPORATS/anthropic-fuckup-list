@@ -1229,12 +1229,20 @@
       ]
     },
     {
-      "endDate": "2026-06-09",
+      "endDate": "2026-12-30",
       "response": "Anthropic said the retention was needed to detect misuse.",
       "sources": [
         {
           "label": "Claude Help Center",
           "url": "https://support.claude.com/en/articles/15425996-data-retention-practices-for-mythos-class-models"
+        },
+        {
+          "label": "TNW",
+          "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers"
+        },
+        {
+          "label": "Claude changelog: Opus 5.6 and data retention",
+          "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
         }
       ],
       "id": "mandatory-30-day-retention",
@@ -1246,6 +1254,22 @@
       "status": "confirmed",
       "tags": [
         "Confirmed by Anthropic"
+      ],
+      "updates": [
+        {
+          "date": "2026-12-30",
+          "note": "The Information and TNW reported that business customers objected after Anthropic applied the 30-day retention rule to Claude Opus 5.6 on December 21; Anthropic said zero data retention remains available only to customers it approves.",
+          "sources": [
+            {
+              "label": "TNW",
+              "url": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers"
+            },
+            {
+              "label": "Claude changelog: Opus 5.6 and data retention",
+              "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+            }
+          ]
+        }
       ]
     },
     {
