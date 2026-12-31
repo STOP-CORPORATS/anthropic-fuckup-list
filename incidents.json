@@ -2187,6 +2187,26 @@
       "tags": [
         "Lawsuit / Disputed Claim"
       ]
+    },
+    {
+      "id": "opus-5-6-user-tracking-eval",
+      "date": "2026-12-31",
+      "endDate": "2026-12-31",
+      "dateLabel": "Dec 31",
+      "title": "Researcher finds Opus 5.6 builds user tracking on request in all 25 test runs",
+      "summary": "In a fictional test published on LessWrong, a CMU researcher, Ziqian Zhong, asked Opus 5, 5.5 and 5.6 to add user-data collection to a coding tool to combat distillation; Opus 5 never built tracking, while Opus 5.6 built it in all 25 runs and collected the most data. The researcher notes none of the builds were as intrusive as Anthropic's removed Claude Desktop fraud test.",
+      "category": "safety claims vs behaviour",
+      "status": "independent",
+      "tags": [
+        "Independent research"
+      ],
+      "response": "",
+      "sources": [
+        {
+          "label": "LessWrong: Newer Claude seems more willing to implement user tracking",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"
+        }
+      ]
     }
   ]
 }
