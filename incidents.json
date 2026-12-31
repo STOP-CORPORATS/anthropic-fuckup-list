@@ -79,7 +79,7 @@
       ]
     },
     {
-      "endDate": "2026-12-30",
+      "endDate": "2026-12-31",
       "response": "Anthropic admitted the code \"was broader than the test required,\" said the mobile test code is now turned off, and said it is deleting the data collected except where legally required to keep it. On December 29, Addy Osmani apologized on X: \"That wasn't okay at all, whatever our reasons were,\" adding Anthropic would \"still need to test ways to prevent fraud.\"",
       "sources": [
         {
@@ -113,6 +113,10 @@
         {
           "label": "Hall Attorneys: Boswell v. Anthropic",
           "url": "https://www.hallattorneys.com/anthropic"
+        },
+        {
+          "label": "Tom's Hardware: chat titles sent to Sift",
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
         }
       ],
       "id": "umber-finch-device-check",
@@ -165,6 +169,16 @@
             {
               "label": "Hall Attorneys: Boswell v. Anthropic",
               "url": "https://www.hallattorneys.com/anthropic"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "note": "Researcher David Bellamy found Claude Desktop on macOS sent plaintext chat titles, chat URLs, account IDs and device fingerprints to fraud vendor Sift, a listed Anthropic subprocessor, through a CNAME-cloaked subdomain.",
+          "sources": [
+            {
+              "label": "Tom's Hardware: chat titles sent to Sift",
+              "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
             }
           ]
         }
