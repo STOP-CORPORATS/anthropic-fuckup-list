@@ -181,6 +181,16 @@
               "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
             }
           ]
+        },
+        {
+          "date": "2026-12-31",
+          "note": "A second proposed class action, Pokala et al. v. Anthropic, PBC (N.D. Cal. No. 3:26-cv-17187), alleges Umber Finch searched users' computers and phones without consent and that an equivalent remains in the Claude mobile apps; no class has been certified.",
+          "sources": [
+            {
+              "label": "Pokala v. Anthropic complaint (CourtListener)",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.488231/gov.uscourts.cand.488231.1.0.pdf"
+            }
+          ]
         }
       ]
     },
