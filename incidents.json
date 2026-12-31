@@ -1,6 +1,6 @@
 {
   "title": "Anthropic Incident Tracker",
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "slots": {
     "incidents_archive": "incidents_archive.json",
     "incidents": "incidents_current.json"
@@ -105,6 +105,14 @@
         {
           "label": "MACCUS: Sift tracker remains",
           "url": "https://maccus.fr/en/claude-desktop-sift-glistening-summit/"
+        },
+        {
+          "label": "Class action complaint (CourtListener)",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.488253/gov.uscourts.cand.488253.1.0.pdf"
+        },
+        {
+          "label": "Hall Attorneys: Boswell v. Anthropic",
+          "url": "https://www.hallattorneys.com/anthropic"
         }
       ],
       "id": "umber-finch-device-check",
@@ -143,6 +151,20 @@
             {
               "label": "MACCUS: Sift tracker remains",
               "url": "https://maccus.fr/en/claude-desktop-sift-glistening-summit/"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-30",
+          "note": "Two paying subscribers, Ryan Boswell and James Downey, filed a proposed class action (Boswell et al. v. Anthropic, PBC, N.D. Cal. No. 3:26-cv-17205) alleging Anthropic used Umber Finch to inspect customers' computers without asking them; no class has been certified.",
+          "sources": [
+            {
+              "label": "Class action complaint (CourtListener)",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.488253/gov.uscourts.cand.488253.1.0.pdf"
+            },
+            {
+              "label": "Hall Attorneys: Boswell v. Anthropic",
+              "url": "https://www.hallattorneys.com/anthropic"
             }
           ]
         }
