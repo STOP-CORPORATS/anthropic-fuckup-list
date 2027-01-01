@@ -735,6 +735,66 @@
       ]
     },
     {
+      "id": "policy-communications-surrogate-program-job",
+      "date": "2026-12-04",
+      "endDate": "2026-12-30",
+      "dateLabel": "Dec 4–30 (job posted Dec 4; drew attention Dec 30)",
+      "title": "Anthropic advertises up to $295K for DC role to build a \"surrogate program\"",
+      "summary": "Anthropic posted a Washington, DC job ad for a Policy Communications Manager paying $265,000–$295,000 a year, with duties including: \"Develop a repeatable surrogate program workflow, identifying and preparing credible third-party voices to carry Anthropic's message.\" The ad also asks the hire to \"Manage an issue-tracking and rapid-response prep process for politics, White House and administration issues, and right-of-center critics,\" and describes the role as having \"a particular focus on building credibility across the political spectrum.\" The listed salary is for the person hired into this role; the ad does not say whether third-party voices would be paid or required to disclose their relationship with Anthropic. The ad drew attention on December 30, when Epic Games CEO Tim Sweeney called the proposed surrogate program \"astroturfing.\" As of January 1, 2027, this ad and seven other Anthropic policy, communications, advocacy and compliance job ads were listed with maximum annual salaries totaling $2.24 million. Separately, Anthropic announced in February 2026 that it would contribute $20 million to Public First Action, a bipartisan group that advocates for AI safeguards.",
+      "category": "other",
+      "status": "confirmed",
+      "tags": [
+        "Confirmed by Anthropic"
+      ],
+      "response": "Fox News reported on December 30, 2026 that Anthropic had not immediately responded to its request for comment.",
+      "sources": [
+        {
+          "label": "Anthropic job ad: Policy Communications Manager, DC",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499471008"
+        },
+        {
+          "label": "Fox News",
+          "url": "https://www.foxnews.com/media/ai-giant-anthropic-offers-295k-job-preparing-rapid-response-right-of-center-critics"
+        },
+        {
+          "label": "Tim Sweeney on X",
+          "url": "https://x.com/TimSweeneyEpic/status/2138242028651557332"
+        },
+        {
+          "label": "Anthropic: $20 million for Public First Action",
+          "url": "https://www.anthropic.com/news/donate-public-first-action"
+        },
+        {
+          "label": "Anthropic job ad: Policy Development, Technical AI Governance",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008"
+        },
+        {
+          "label": "Anthropic job ad: Policy Advocacy - Political Research",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5435471008"
+        },
+        {
+          "label": "Anthropic job ad: Copywriter, Policy",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5503180008"
+        },
+        {
+          "label": "Anthropic job ad: Senior Compliance Program Manager, Political Law",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5433952008"
+        },
+        {
+          "label": "Anthropic job ad: External Affairs, US Federal",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5498556008"
+        },
+        {
+          "label": "Anthropic job ad: State and Local Affairs Lead, Midwest",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5435343008"
+        },
+        {
+          "label": "Anthropic job ad: Policy Development, Safety Practices & Standards",
+          "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511630008"
+        }
+      ]
+    },
+    {
       "endDate": "2026-11-24",
       "response": "",
       "sources": [
