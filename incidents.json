@@ -129,6 +129,10 @@
         {
           "label": "Moneycontrol: Anthropic to audit data practices",
           "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-article-14114851.html"
+        },
+        {
+          "label": "Munaim v. Anthropic complaint (CourtListener)",
+          "url": "https://www.courtlistener.com/docket/75596242/1/munaim-v-anthropic-pbc/"
         }
       ],
       "id": "umber-finch-device-check",
@@ -201,6 +205,16 @@
             {
               "label": "Pokala v. Anthropic complaint (CourtListener)",
               "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.488231/gov.uscourts.cand.488231.1.0.pdf"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-31",
+          "note": "A third proposed class action, Munaim v. Anthropic, PBC (N.D. Cal. No. 3:26-cv-17277), filed by a Claude Pro subscriber, alleges Anthropic ran the device-inspection program on paying subscribers' personal computers without notice or permission; no class has been certified.",
+          "sources": [
+            {
+              "label": "Munaim v. Anthropic complaint (CourtListener)",
+              "url": "https://www.courtlistener.com/docket/75596242/1/munaim-v-anthropic-pbc/"
             }
           ]
         },
