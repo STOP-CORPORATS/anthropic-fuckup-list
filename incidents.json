@@ -1,6 +1,6 @@
 {
   "title": "Anthropic Incident Tracker",
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "slots": {
     "incidents_archive": "incidents_archive.json",
     "incidents": "incidents_current.json"
@@ -79,8 +79,8 @@
       ]
     },
     {
-      "endDate": "2026-12-31",
-      "response": "Anthropic admitted the code \"was broader than the test required,\" said the mobile test code is now turned off, and said it is deleting the data collected except where legally required to keep it. On December 29, Addy Osmani apologized on X: \"That wasn't okay at all, whatever our reasons were,\" adding Anthropic would \"still need to test ways to prevent fraud.\"",
+      "endDate": "2027-01-01",
+      "response": "Anthropic admitted the code \"was broader than the test required,\" said the mobile test code is now turned off, and said it is deleting the data collected except where legally required to keep it. On December 29, Addy Osmani apologized on X: \"That wasn't okay at all, whatever our reasons were,\" adding Anthropic would \"still need to test ways to prevent fraud.\" On January 1, Anthropic's Help Center confirmed the titles and some location data were sent to Sift in error and are being deleted, and Rahul Patil apologized, promising privacy principles plus audits of vendors and of its own data collection.",
       "sources": [
         {
           "label": "Business Insider",
@@ -117,13 +117,25 @@
         {
           "label": "Tom's Hardware: chat titles sent to Sift",
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+        },
+        {
+          "label": "Anthropic notice: chat titles and location data shared with Sift",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "label": "Rahul Patil apology (Anthropic on X)",
+          "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+        },
+        {
+          "label": "Moneycontrol: Anthropic to audit data practices",
+          "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-article-14114851.html"
         }
       ],
       "id": "umber-finch-device-check",
       "date": "2026-12-27",
-      "dateLabel": "Dec 27–30 (test ran Dec 15–27)",
+      "dateLabel": "Dec 27–Jan 1 (test ran Dec 15–27)",
       "title": "Umber Finch: undisclosed device-inspection module in Claude Desktop",
-      "summary": "Researchers exposed an undocumented, encrypted device-inspection module, Umber Finch, inside Claude Desktop; in offline Windows testing it ran 153 native system queries and compiled a 136-field report including hardware IDs, open ports and keyboard and mouse activity counts. Anthropic's December 29 notice said the test ran December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts, and that its iOS and Android apps contained code for a similar test.",
+      "summary": "Researchers exposed an undocumented, encrypted device-inspection module, Umber Finch, inside Claude Desktop; in offline Windows testing it ran 153 native system queries and compiled a 136-field report including hardware IDs, open ports and keyboard and mouse activity counts. Anthropic's December 29 notice said the test ran December 15–27 on fewer than 10% of Free, Pro, Max and Ultra accounts, and that its iOS and Android apps contained code for a similar test. Anthropic later confirmed that Claude had also sent chat, project and artifact titles, and in limited cases mobile location data, to fraud vendor Sift.",
       "category": "privacy & surveillance",
       "status": "confirmed",
       "tags": [
@@ -189,6 +201,30 @@
             {
               "label": "Pokala v. Anthropic complaint (CourtListener)",
               "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.488231/gov.uscourts.cand.488231.1.0.pdf"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Anthropic confirmed it unintentionally sent chat, project and artifact titles (Claude web and Desktop, June 2024 to December 2026) and, in limited cases, mobile location data to fraud vendor Sift, and said Sift is deleting the data.",
+          "sources": [
+            {
+              "label": "Anthropic notice: chat titles and location data shared with Sift",
+              "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "Engineering head Rahul Patil apologized for two privacy incidents in a week and promised published privacy principles, an audit of all vendor relationships and of Anthropic's own data collection.",
+          "sources": [
+            {
+              "label": "Rahul Patil apology (Anthropic on X)",
+              "url": "https://x.com/AnthropicAI/status/2138823724597948788"
+            },
+            {
+              "label": "Moneycontrol: Anthropic to audit data practices",
+              "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-article-14114851.html"
             }
           ]
         }
