@@ -1,6 +1,6 @@
 {
   "title": "Anthropic Incident Tracker",
-  "lastUpdated": "2027-01-01",
+  "lastUpdated": "2027-01-02",
   "slots": {
     "incidents_archive": "incidents_archive.json",
     "incidents": "incidents_current.json"
@@ -133,6 +133,10 @@
         {
           "label": "Munaim v. Anthropic complaint (CourtListener)",
           "url": "https://www.courtlistener.com/docket/75596242/1/munaim-v-anthropic-pbc/"
+        },
+        {
+          "label": "CourtListener: Ramirez v. Anthropic, PBC, No. 3:27-cv-00002 (N.D. Cal.), complaint",
+          "url": "https://www.courtlistener.com/docket/75597629/1/ramirez-v-anthropic-pbc/"
         }
       ],
       "id": "umber-finch-device-check",
@@ -239,6 +243,16 @@
             {
               "label": "Moneycontrol: Anthropic to audit data practices",
               "url": "https://www.moneycontrol.com/artificial-intelligence/anthropic-to-audit-data-practices-vendor-ties-after-privacy-incidents-article-14114851.html"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-01",
+          "note": "A fourth proposed class action, Ramirez et al. v. Anthropic, PBC (N.D. Cal. No. 3:27-cv-00002), alleges Claude sent users' chat titles, with account identifiers and device fingerprints, to fraud vendor Sift and that Sift collected location data through Claude's mobile apps, claiming violations of California's privacy law (CIPA); no class has been certified.",
+          "sources": [
+            {
+              "label": "CourtListener: Ramirez v. Anthropic, PBC, No. 3:27-cv-00002 (N.D. Cal.), complaint",
+              "url": "https://www.courtlistener.com/docket/75597629/1/ramirez-v-anthropic-pbc/"
             }
           ]
         }
